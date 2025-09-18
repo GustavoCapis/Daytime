@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(175, 218, 253);
+    font: normal 15pt Arial;
+    
+}
+
+header {
+    color: white;
+    text-align: center;
+
+}
+
+section {
+    background-color: rgba(184, 170, 170, 0.411);
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 7px 7px 15px rgb(80, 79, 79) ;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+div {
+    text-align: center;
+}
+
+#msg {
+    padding: 7pt;
+    font-weight: bold;
+    font-family: cursive;
+    color: rgb(41, 62, 82);
+}
+
+#img {
+    border-radius: 50%;
+    height: 250px;
+    width: 250px;
+    padding: 15pt;
+    margin-bottom: 30pt;
+}
